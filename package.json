@@ -1,6 +1,6 @@
 {
   "name": "@ag-vibe/cli",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "CLI for the ag-vibe allinone platform.",
   "homepage": "https://github.com/ag-vibe/cli#readme",
   "bugs": {
