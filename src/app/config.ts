@@ -6,7 +6,7 @@ export type CliConfig = {
   token?: string;
 };
 
-const DEFAULT_API_BASE_URL = "http://localhost:2910/api/v1";
+const DEFAULT_API_BASE_URL = "https://allinone.wibus.ren/api/v1";
 const DEFAULT_TIMEOUT_MS = 15000;
 
 function normalizeUrl(url: string): string {

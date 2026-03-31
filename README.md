@@ -36,7 +36,7 @@ npx @ag-vibe/cli api /memos -X GET -i
 
 Environment variables:
 
-- `AGV_API_URL`: Base API URL (default `http://localhost:2910/api/v1`)
+- `AGV_API_URL`: Base API URL (default `https://allinone.wibus.ren/api/v1`, use `http://localhost:2910/api/v1` for dev)
 - `AGV_TIMEOUT_MS`: Request timeout in ms (default `15000`)
 - `AGV_TOKEN`: Auth token override
 - `AGV_OPENAPI_PATH`: Override OpenAPI spec path for command validation (default `specs/v1.yaml`)
